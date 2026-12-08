@@ -47,19 +47,22 @@ Puis visitez [http://localhost:8080](http://localhost:8080).
 | Services | `pages/services.html` |
 | Contact | `pages/contact.html` |
 
-## Placeholders à remplacer (Exo)
+## Coordonnées officielles
+
+- WhatsApp : [+243 832 423 088](https://wa.me/243832423088)
+- GitHub : [github.com/exoceexo57-alt](https://github.com/exoceexo57-alt)
+- Aucune adresse e-mail n’est publiée (non fournie).
+
+## Placeholders restants (Exo)
 
 - Photo de profil : `images/profile/placeholder.svg`
-- E-mail de contact : `js/contact.js` (`CONTACT_EMAIL`) et liens mailto sur Contact
-- WhatsApp : lien `wa.me` sur `pages/contact.html`
-- Réseaux sociaux (GitHub, LinkedIn) : liens placeholder sur Contact
 - Captures réelles des projets (hors démos SVG) dans `images/projects/`
 - Identité / textes personnels si vous souhaitez enrichir la page À propos (sans inventer de parcours)
 
 ## Formulaire de contact
 
-Le formulaire utilise un flux **mailto** honnête : aucune donnée n’est envoyée à un serveur.  
-Remplacez `contact@belkacreator.example` par votre adresse réelle avant mise en production.
+Le formulaire ouvre **WhatsApp** dans un nouvel onglet avec un message prérempli.  
+Aucune donnée n’est envoyée à un serveur depuis ce site statique.
 
 ## Licence
 

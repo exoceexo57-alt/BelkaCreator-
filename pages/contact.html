@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contactez BelkaCreator pour discuter d’un site vitrine, portfolio ou refonte web. Formulaire et canaux de contact.">
+  <meta name="description" content="Contactez BelkaCreator sur WhatsApp (+243 832 423 088) ou retrouvez le profil GitHub pour discuter de votre projet web.">
   <meta name="theme-color" content="#05070D">
   <title>Contact — BelkaCreator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,13 @@
       <div class="container reveal">
         <span class="eyebrow">Contact</span>
         <h1>Parlons de votre prochain site</h1>
-        <p>Décrivez votre idée, votre délai ou votre brief — je vous répondrai dès que les coordonnées définitives seront renseignées.</p>
+        <p>Décrivez votre idée, votre délai ou votre brief — le canal officiel est WhatsApp.</p>
+        <div class="contact-cta-row">
+          <a class="btn btn-whatsapp" href="https://wa.me/243832423088" target="_blank" rel="noopener noreferrer">
+            Me contacter sur WhatsApp
+            <i data-lucide="message-circle" width="18" height="18" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -56,7 +62,7 @@
               <input id="name" name="name" type="text" autocomplete="name" required placeholder="Votre nom">
             </div>
             <div class="form-field">
-              <label for="email">E-mail</label>
+              <label for="email">Votre e-mail</label>
               <input id="email" name="email" type="email" autocomplete="email" required placeholder="vous@exemple.com">
             </div>
             <div class="form-field">
@@ -67,50 +73,42 @@
               <label for="message">Message</label>
               <textarea id="message" name="message" required placeholder="Parlez-moi de votre projet…"></textarea>
             </div>
-            <button class="btn btn-primary" type="submit">
-              Envoyer le message
-              <i data-lucide="send" width="18" height="18" aria-hidden="true"></i>
+            <button class="btn btn-whatsapp" type="submit">
+              Envoyer via WhatsApp
+              <i data-lucide="message-circle" width="18" height="18" aria-hidden="true"></i>
             </button>
             <p class="form-hint">
-              Comportement provisoire : le bouton ouvre votre application e-mail via
-              <strong>mailto</strong> (aucune donnée n’est envoyée à un serveur depuis ce site).
-              Remplacez l’adresse placeholder dans <code>js/contact.js</code> par votre e-mail réel.
+              Aucun serveur d’envoi : le formulaire ouvre WhatsApp
+              (<strong>(+243 832 423 088)</strong> dans un nouvel onglet avec votre message prérempli.
+              Votre e-mail sert uniquement à figurer dans le message pour le rappel.
             </p>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </div>
         </form>
 
         <aside class="glass-card contact-aside reveal reveal-delay-1">
-          <h2 class="eyebrow" style="margin-bottom:0.75rem;">Autres canaux</h2>
-          <p style="margin:0;color:var(--gray);">Placeholders à remplacer par vos vraies coordonnées.</p>
+          <h2 class="eyebrow" style="margin-bottom:0.75rem;">Coordonnées officielles</h2>
+          <p style="margin:0;color:var(--gray);">BelkaCreator — canaux publiés uniquement.</p>
           <div class="contact-channels">
-            <a class="channel" href="https://wa.me/0000000000" target="_blank" rel="noopener noreferrer">
+            <a class="channel" href="https://wa.me/243832423088" target="_blank" rel="noopener noreferrer">
               <i data-lucide="message-circle" aria-hidden="true"></i>
               <div>
                 <strong>WhatsApp</strong>
-                <span>Numéro à renseigner</span>
+                <span>+243 832 423 088</span>
               </div>
             </a>
-            <a class="channel" href="mailto:contact@belkacreator.example">
-              <i data-lucide="mail" aria-hidden="true"></i>
-              <div>
-                <strong>E-mail</strong>
-                <span>contact@belkacreator.example</span>
-              </div>
-            </a>
-            <a class="channel" href="#" aria-disabled="true">
+            <a class="channel" href="https://github.com/exoceexo57-alt" target="_blank" rel="noopener noreferrer">
               <i data-lucide="github" aria-hidden="true"></i>
               <div>
                 <strong>GitHub</strong>
-                <span>Profil social à lier</span>
+                <span>github.com/exoceexo57-alt</span>
               </div>
             </a>
-            <a class="channel" href="#" aria-disabled="true">
-              <i data-lucide="linkedin" aria-hidden="true"></i>
-              <div>
-                <strong>LinkedIn</strong>
-                <span>Profil social à lier</span>
-              </div>
+          </div>
+          <div class="contact-cta-row">
+            <a class="btn btn-whatsapp" href="https://wa.me/243832423088" target="_blank" rel="noopener noreferrer">
+              Me contacter sur WhatsApp
+              <i data-lucide="message-circle" width="18" height="18" aria-hidden="true"></i>
             </a>
           </div>
         </aside>
@@ -138,7 +136,14 @@
       </div>
       <div class="footer-bottom">
         <p>© <span data-year></span> BelkaCreator. Tous droits réservés.</p>
-        <p>Site statique HTML · CSS · JavaScript</p>
+        <div class="footer-social">
+          <a class="social-link" href="https://github.com/exoceexo57-alt" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub BelkaCreator">
+            <i data-lucide="github" aria-hidden="true"></i>
+          </a>
+          <a class="social-link whatsapp" href="https://wa.me/243832423088" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp BelkaCreator">
+            <i data-lucide="message-circle" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
     </div>
   </footer>

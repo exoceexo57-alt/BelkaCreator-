@@ -2,8 +2,8 @@
   const form = document.getElementById("contact-form");
   if (!form) return;
 
-  // Remplacez par l’e-mail réel d’Exo / BelkaCreator
-  const CONTACT_EMAIL = "contact@belkacreator.example";
+  // Coordonnée officielle BelkaCreator — WhatsApp uniquement (pas d’e-mail inventé)
+  const WHATSAPP_URL = "https://wa.me/243832423088";
   const status = document.getElementById("form-status");
 
   function setStatus(message, type) {
@@ -31,30 +31,28 @@
     }
 
     if (!isValidEmail(email)) {
-      setStatus("Veuillez indiquer une adresse e-mail valide.", "is-error");
+      setStatus("Veuillez indiquer une adresse e-mail valide pour le rappel.", "is-error");
       return;
     }
 
-    const body = [
+    const text = [
+      "Bonjour BelkaCreator,",
+      "",
       "Nom : " + name,
-      "E-mail : " + email,
+      "E-mail (pour me recontacter) : " + email,
+      "Sujet : " + subject,
       "",
       message
     ].join("\n");
 
-    const mailto =
-      "mailto:" +
-      encodeURIComponent(CONTACT_EMAIL) +
-      "?subject=" +
-      encodeURIComponent("[BelkaCreator] " + subject) +
-      "&body=" +
-      encodeURIComponent(body);
+    const whatsapp =
+      WHATSAPP_URL + "?text=" + encodeURIComponent(text);
 
     setStatus(
-      "Ouverture de votre client e-mail… Aucun envoi serveur n’est effectué depuis ce site statique.",
+      "Ouverture de WhatsApp dans un nouvel onglet… Aucun envoi serveur n’est effectué depuis ce site.",
       "is-success"
     );
 
-    window.location.href = mailto;
+    window.open(whatsapp, "_blank", "noopener,noreferrer");
   });
 })();
