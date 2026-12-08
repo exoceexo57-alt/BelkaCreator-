@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compétences BelkaCreator : HTML5, CSS3, JavaScript, responsive design, UI/UX, intégration web et optimisation frontend.">
+  <meta name="theme-color" content="#05070D">
+  <title>Compétences — BelkaCreator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html" aria-label="BelkaCreator — Accueil">
+        <img src="../images/logo/belkacreator-mark.svg" alt="" width="36" height="36">
+        <span>BelkaCreator</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+      <nav id="menu-principal" class="nav-links" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a class="active" href="skills.html">Compétences</a>
+        <a href="projects.html">Projets</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html">Me contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow">Compétences</span>
+        <h1>Un socle front-end clair et maîtrisé</h1>
+        <p>Des briques essentielles pour concevoir, intégrer et peaufiner des expériences web modernes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="skills-grid">
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true"><i data-lucide="file-code-2"></i></div>
+            <h3>HTML5</h3>
+            <p>Structure sémantique, accessibilité de base et balisage propre pour un contenu durable et indexable.</p>
+          </article>
+
+          <article class="glass-card skill-card reveal reveal-delay-1">
+            <div class="skill-icon" aria-hidden="true"><i data-lucide="palette"></i></div>
+            <h3>CSS3</h3>
+            <p>Mises en page modernes, variables, glassmorphism léger, gradients et transitions soignées sans surcharge.</p>
+          </article>
+
+          <article class="glass-card skill-card reveal reveal-delay-2">
+            <div class="skill-icon" aria-hidden="true"><i data-lucide="braces"></i></div>
+            <h3>JavaScript</h3>
+            <p>Interactions utiles : navigation, animations au scroll, formulaires et micro-UX en vanilla JS.</p>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true"><i data-lucide="smartphone"></i></div>
+            <h3>Responsive Design</h3>
+            <p>Adaptation fluide du desktop au mobile, grilles flexibles et prévention du débordement horizontal.</p>
+          </article>
+
+          <article class="glass-card skill-card reveal reveal-delay-1">
+            <div class="skill-icon" aria-hidden="true"><i data-lucide="pen-tool"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>Hiérarchie visuelle, lisibilité et parcours utilisateur simples pour une première impression nette.</p>
+          </article>
+
+          <article class="glass-card skill-card reveal reveal-delay-2">
+            <div class="skill-icon" aria-hidden="true"><i data-lucide="layout-template"></i></div>
+            <h3>Intégration web</h3>
+            <p>Passage du concept à des pages fidèles, cohérentes et prêtes à être déployées en site statique.</p>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true"><i data-lucide="gauge"></i></div>
+            <h3>Optimisation frontend</h3>
+            <p>Images lazy-load, assets légers, animations respectueuses et focus sur la fluidité perçue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="../index.html">
+            <img src="../images/logo/belkacreator-mark.svg" alt="" width="36" height="36">
+            <span>BelkaCreator</span>
+          </a>
+          <p>Portfolio freelance — développement web front-end, interfaces modernes et sites responsives.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Liens pied de page">
+          <a href="about.html">À propos</a>
+          <a href="skills.html">Compétences</a>
+          <a href="projects.html">Projets</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year></span> BelkaCreator. Tous droits réservés.</p>
+        <p>Site statique HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Retour en haut">
+    <i data-lucide="chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

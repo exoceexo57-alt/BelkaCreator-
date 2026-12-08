@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="Illustration code et interfaces">
+  <defs>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="560" height="420" rx="24" fill="url(#panel)" stroke="#1E3A5F"/>
+  <circle cx="36" cy="36" r="6" fill="#EF4444" opacity="0.8"/>
+  <circle cx="56" cy="36" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="76" cy="36" r="6" fill="#22C55E" opacity="0.8"/>
+  <rect x="120" y="28" width="280" height="16" rx="8" fill="#1E293B"/>
+  <text x="48" y="100" fill="#60A5FA" font-family="ui-monospace,monospace" font-size="18">&lt;section class="hero"&gt;</text>
+  <text x="64" y="140" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="16">  &lt;h1&gt;BelkaCreator&lt;/h1&gt;</text>
+  <text x="64" y="176" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="16">  &lt;p&gt;expériences web modernes&lt;/p&gt;</text>
+  <text x="48" y="216" fill="#60A5FA" font-family="ui-monospace,monospace" font-size="18">&lt;/section&gt;</text>
+  <rect x="48" y="260" width="200" height="10" rx="5" fill="url(#accent)" opacity="0.9" filter="url(#glow)"/>
+  <rect x="48" y="286" width="150" height="10" rx="5" fill="#3B82F6" opacity="0.55"/>
+  <rect x="48" y="312" width="240" height="10" rx="5" fill="#2563EB" opacity="0.35"/>
+  <rect x="320" y="250" width="180" height="110" rx="16" fill="#05070D" stroke="#2563EB" stroke-opacity="0.45"/>
+  <rect x="340" y="276" width="90" height="12" rx="6" fill="#F8FAFC" opacity="0.8"/>
+  <rect x="340" y="302" width="140" height="8" rx="4" fill="#94A3B8" opacity="0.5"/>
+  <rect x="340" y="324" width="70" height="18" rx="9" fill="#2563EB"/>
+</svg>

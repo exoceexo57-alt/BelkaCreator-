@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="À propos de BelkaCreator — profil freelance, vision, méthode et exigences de qualité pour des expériences web modernes.">
+  <meta name="theme-color" content="#05070D">
+  <title>À propos — BelkaCreator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html" aria-label="BelkaCreator — Accueil">
+        <img src="../images/logo/belkacreator-mark.svg" alt="" width="36" height="36">
+        <span>BelkaCreator</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+      <nav id="menu-principal" class="nav-links" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a class="active" href="about.html">À propos</a>
+        <a href="skills.html">Compétences</a>
+        <a href="projects.html">Projets</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html">Me contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow">À propos</span>
+        <h1>BelkaCreator, freelance du web moderne</h1>
+        <p>Un profil tourné vers des interfaces élégantes, une intégration soignée et une expérience utilisateur claire.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-layout">
+        <figure class="about-photo reveal">
+          <img src="../images/profile/placeholder.svg" alt="Emplacement réservé pour la photo de profil de BelkaCreator" width="480" height="600" loading="lazy">
+          <figcaption>Photo de profil à remplacer par votre portrait professionnel.</figcaption>
+        </figure>
+
+        <div>
+          <article class="glass-card editorial-block reveal">
+            <h2>Profil</h2>
+            <p>
+              BelkaCreator est une activité freelance dédiée à la création de sites et d’interfaces web.
+              Le focus : HTML, CSS et JavaScript, pour des pages lisibles, responsives et agréables à parcourir.
+            </p>
+            <p>
+              Ce site présente une identité visuelle, une méthode de travail et des exemples de réalisations —
+              sans inventer de parcours ni de références clients.
+            </p>
+          </article>
+
+          <article class="glass-card editorial-block reveal reveal-delay-1">
+            <h2>Vision</h2>
+            <p>
+              Un bon site n’est pas une accumulation d’effets : c’est une composition claire, une hiérarchie typographique
+              nette et une atmosphère qui reflète la marque. BelkaCreator privilégie le contraste, la lumière et
+              des accents bleus sur fond sombre pour une présence professionnelle et contemporaine.
+            </p>
+          </article>
+
+          <article class="glass-card editorial-block reveal reveal-delay-2">
+            <h2>Méthode</h2>
+            <p>
+              Comprendre l’objectif, structurer le contenu, puis soigner l’intégration et les interactions.
+              Chaque page est pensée pour la navigation, l’accessibilité de base et une lecture confortable
+              sur mobile comme sur grand écran.
+            </p>
+          </article>
+
+          <article class="glass-card editorial-block reveal reveal-delay-3">
+            <h2>Qualité &amp; objectifs</h2>
+            <p>
+              Code propre, sémantique et maintenable. Animations discrètes, respect de
+              <em>prefers-reduced-motion</em>, et détails d’interface (survols, focus, états actifs) soignés.
+            </p>
+            <p>
+              Objectif : accompagner des projets de vitrines, portfolios et sites d’entreprise avec une
+              exécution front-end solide — et laisser la place aux vraies informations de contact et de parcours
+              lorsque vous serez prêt à les publier.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="../index.html">
+            <img src="../images/logo/belkacreator-mark.svg" alt="" width="36" height="36">
+            <span>BelkaCreator</span>
+          </a>
+          <p>Portfolio freelance — développement web front-end, interfaces modernes et sites responsives.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Liens pied de page">
+          <a href="about.html">À propos</a>
+          <a href="skills.html">Compétences</a>
+          <a href="projects.html">Projets</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year></span> BelkaCreator. Tous droits réservés.</p>
+        <p>Site statique HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Retour en haut">
+    <i data-lucide="chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
