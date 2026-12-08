@@ -110,7 +110,7 @@
 }
 
 @media (max-width: 380px) {
-  .logo span {
-    font-size: 1rem;
+  .logo {
+    font-size: 1.1rem;
   }
 }
