@@ -6,15 +6,67 @@
   const WHATSAPP_URL = "https://wa.me/243832423088";
   const status = document.getElementById("form-status");
 
-  function setStatus(message, type) {
+  function setStatus(message, type, linkHref) {
     if (!status) return;
-    status.textContent = message;
     status.classList.remove("is-error", "is-success");
     if (type) status.classList.add(type);
+    status.textContent = "";
+
+    const text = document.createElement("span");
+    text.textContent = message;
+    status.appendChild(text);
+
+    if (linkHref) {
+      status.appendChild(document.createTextNode(" "));
+      const link = document.createElement("a");
+      link.href = linkHref;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "Ouvrir WhatsApp";
+      status.appendChild(link);
+    }
   }
 
   function isValidEmail(value) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  }
+
+  function buildWhatsAppUrl(name, email, subject, message) {
+    const text = [
+      "Bonjour BelkaCreator,",
+      "",
+      "Nom : " + name,
+      "E-mail (pour me recontacter) : " + email,
+      "Sujet : " + subject,
+      "",
+      message
+    ].join("\n");
+
+    return WHATSAPP_URL + "?text=" + encodeURIComponent(text);
+  }
+
+  function openWhatsApp(url) {
+    var popup = null;
+    try {
+      popup = window.open(url, "_blank");
+      if (popup) {
+        try {
+          popup.opener = null;
+        } catch (err) {
+          /* ignore */
+        }
+      }
+    } catch (err) {
+      popup = null;
+    }
+
+    if (popup && !popup.closed) {
+      return "tab";
+    }
+
+    // Bloqueur de pop-up : navigation garantie dans le même onglet
+    window.location.assign(url);
+    return "redirect";
   }
 
   form.addEventListener("submit", function (event) {
@@ -35,24 +87,17 @@
       return;
     }
 
-    const text = [
-      "Bonjour BelkaCreator,",
-      "",
-      "Nom : " + name,
-      "E-mail (pour me recontacter) : " + email,
-      "Sujet : " + subject,
-      "",
-      message
-    ].join("\n");
+    const whatsapp = buildWhatsAppUrl(name, email, subject, message);
+    const mode = openWhatsApp(whatsapp);
 
-    const whatsapp =
-      WHATSAPP_URL + "?text=" + encodeURIComponent(text);
-
-    setStatus(
-      "Ouverture de WhatsApp dans un nouvel onglet… Aucun envoi serveur n’est effectué depuis ce site.",
-      "is-success"
-    );
-
-    window.open(whatsapp, "_blank", "noopener,noreferrer");
+    if (mode === "tab") {
+      setStatus(
+        "WhatsApp s’ouvre avec votre message. Cliquez sur Envoyer dans WhatsApp pour me contacter.",
+        "is-success",
+        whatsapp
+      );
+    } else {
+      setStatus("Redirection vers WhatsApp…", "is-success", whatsapp);
+    }
   });
 })();

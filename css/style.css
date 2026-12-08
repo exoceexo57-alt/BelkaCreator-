@@ -674,6 +674,17 @@ select {
   color: var(--cyan);
 }
 
+.form-status a {
+  color: var(--blue-light);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.form-status a:hover {
+  color: var(--cyan);
+}
+
 .contact-channels {
   display: grid;
   gap: 0.85rem;
