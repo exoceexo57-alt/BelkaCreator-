@@ -3,17 +3,19 @@
   const menu = document.querySelector(".nav-links");
   if (!toggle || !menu) return;
 
-  const icon = toggle.querySelector("[data-lucide]");
+  function setToggleIcon(name) {
+    toggle.innerHTML = '<i data-lucide="' + name + '" aria-hidden="true"></i>';
+    if (window.lucide && typeof window.lucide.createIcons === "function") {
+      window.lucide.createIcons();
+    }
+  }
 
   function setOpen(isOpen) {
     menu.classList.toggle("is-open", isOpen);
     document.body.classList.toggle("nav-open", isOpen);
     toggle.setAttribute("aria-expanded", String(isOpen));
     toggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
-    if (icon) {
-      icon.setAttribute("data-lucide", isOpen ? "x" : "menu");
-      if (window.lucide) window.lucide.createIcons();
-    }
+    setToggleIcon(isOpen ? "x" : "home");
   }
 
   toggle.addEventListener("click", function () {
