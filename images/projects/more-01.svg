@@ -1,23 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Aperçu projet">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Projet à venir — emplacement créatif">
   <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1020"/>
-      <stop offset="100%" stop-color="#05070D"/>
+    <linearGradient id="m1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070D"/>
+      <stop offset="100%" stop-color="#0B1020"/>
     </linearGradient>
-    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="m1ac" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
       <stop offset="100%" stop-color="#06B6D4"/>
     </linearGradient>
+    <pattern id="m1grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1E3A5F" stroke-opacity="0.4"/>
+    </pattern>
   </defs>
-  <rect width="800" height="500" fill="url(#pbg)"/>
-  <rect x="48" y="48" width="704" height="404" rx="18" fill="#111827" stroke="#1E3A5F" stroke-width="2"/>
-  <rect x="72" y="84" width="120" height="12" rx="6" fill="#2563EB" opacity="0.9"/>
-  <rect x="72" y="120" width="280" height="18" rx="6" fill="#F8FAFC" opacity="0.85"/>
-  <rect x="72" y="156" width="220" height="10" rx="5" fill="#94A3B8" opacity="0.55"/>
-  <rect x="72" y="220" width="300" height="160" rx="12" fill="#0B1020" stroke="#2563EB" stroke-opacity="0.35"/>
-  <rect x="400" y="220" width="300" height="72" rx="12" fill="#0B1020" stroke="#06B6D4" stroke-opacity="0.3"/>
-  <rect x="400" y="308" width="300" height="72" rx="12" fill="#0B1020" stroke="#3B82F6" stroke-opacity="0.3"/>
-  <rect x="0" y="492" width="800" height="8" fill="url(#line)"/>
-  <text x="72" y="420" fill="#60A5FA" font-family="ui-monospace,monospace" font-size="16">more-01</text>
+  <rect width="800" height="500" fill="url(#m1bg)"/>
+  <rect width="800" height="500" fill="url(#m1grid)"/>
+  <circle cx="400" cy="220" r="110" fill="none" stroke="url(#m1ac)" stroke-width="2" stroke-dasharray="8 10" opacity="0.7"/>
+  <circle cx="400" cy="220" r="70" fill="#0B1224" stroke="#2563EB" stroke-opacity="0.45"/>
+  <path d="M375 220 L395 240 L435 200" fill="none" stroke="#06B6D4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+  <rect x="250" y="330" width="300" height="14" rx="7" fill="url(#m1ac)" opacity="0.85"/>
+  <text x="400" y="380" text-anchor="middle" fill="#F8FAFC" font-family="Space Grotesk,Segoe UI,sans-serif" font-size="28" font-weight="700">Projet à venir</text>
+  <text x="400" y="412" text-anchor="middle" fill="#94A3B8" font-family="DM Sans,Segoe UI,sans-serif" font-size="15">Case study · captures · lien public</text>
+  <rect x="320" y="440" width="160" height="28" rx="14" fill="none" stroke="#60A5FA" stroke-dasharray="4 4"/>
+  <text x="400" y="458" text-anchor="middle" fill="#60A5FA" font-family="DM Sans,Segoe UI,sans-serif" font-size="12" font-weight="600">SLOT 01</text>
 </svg>

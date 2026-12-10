@@ -8,8 +8,8 @@
   --blue-light: #60A5FA;
   --white: #F8FAFC;
   --gray: #94A3B8;
-  --glass: rgba(11, 16, 32, 0.72);
-  --glass-border: rgba(59, 130, 246, 0.22);
+  --glass: rgba(11, 16, 32, 0.78);
+  --glass-border: rgba(59, 130, 246, 0.28);
   --shadow-soft: 0 18px 50px rgba(0, 0, 0, 0.45);
   --shadow-glow: 0 0 40px rgba(37, 99, 235, 0.18);
   --radius: 18px;
@@ -18,7 +18,7 @@
   --container: 1120px;
   --font-display: "Space Grotesk", "Segoe UI", sans-serif;
   --font-body: "DM Sans", "Segoe UI", sans-serif;
-  --transition: 0.28s ease;
+  --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 *,
@@ -42,7 +42,9 @@ body {
     linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-secondary) 45%, var(--bg-deep) 100%);
   background-attachment: fixed;
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 img {
@@ -99,12 +101,16 @@ select {
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: 120;
   height: var(--nav-h);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  background: transparent;
+  background: rgba(5, 7, 13, 0.82);
   border-bottom: 1px solid rgba(37, 99, 235, 0.12);
+}
+
+body.nav-open .site-header {
+  background: rgba(5, 7, 13, 0.96);
 }
 
 .nav {
@@ -211,6 +217,10 @@ select {
   justify-content: center;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
+}
+
+.nav-backdrop {
+  display: none;
 }
 
 .btn:disabled,

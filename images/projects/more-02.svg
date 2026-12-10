@@ -1,23 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Aperçu projet">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Projet à venir — second emplacement">
   <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="m2bg" x1="100%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0B1020"/>
       <stop offset="100%" stop-color="#05070D"/>
     </linearGradient>
-    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
-      <stop offset="100%" stop-color="#06B6D4"/>
+    <linearGradient id="m2ac" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="500" fill="url(#pbg)"/>
-  <rect x="48" y="48" width="704" height="404" rx="18" fill="#111827" stroke="#1E3A5F" stroke-width="2"/>
-  <rect x="72" y="84" width="120" height="12" rx="6" fill="#2563EB" opacity="0.9"/>
-  <rect x="72" y="120" width="280" height="18" rx="6" fill="#F8FAFC" opacity="0.85"/>
-  <rect x="72" y="156" width="220" height="10" rx="5" fill="#94A3B8" opacity="0.55"/>
-  <rect x="72" y="220" width="300" height="160" rx="12" fill="#0B1020" stroke="#2563EB" stroke-opacity="0.35"/>
-  <rect x="400" y="220" width="300" height="72" rx="12" fill="#0B1020" stroke="#06B6D4" stroke-opacity="0.3"/>
-  <rect x="400" y="308" width="300" height="72" rx="12" fill="#0B1020" stroke="#3B82F6" stroke-opacity="0.3"/>
-  <rect x="0" y="492" width="800" height="8" fill="url(#line)"/>
-  <text x="72" y="420" fill="#60A5FA" font-family="ui-monospace,monospace" font-size="16">more-02</text>
+  <rect width="800" height="500" fill="url(#m2bg)"/>
+  <rect x="80" y="70" width="280" height="180" rx="18" fill="#0B1224" stroke="#2563EB" stroke-opacity="0.35" transform="rotate(-6 220 160)"/>
+  <rect x="420" y="90" width="280" height="180" rx="18" fill="#0B1224" stroke="#06B6D4" stroke-opacity="0.35" transform="rotate(5 560 180)"/>
+  <rect x="240" y="200" width="320" height="200" rx="20" fill="#111827" stroke="url(#m2ac)" stroke-width="1.5"/>
+  <rect x="280" y="240" width="140" height="12" rx="6" fill="url(#m2ac)"/>
+  <rect x="280" y="270" width="240" height="16" rx="6" fill="#F8FAFC" opacity="0.85"/>
+  <rect x="280" y="302" width="180" height="8" rx="4" fill="#64748B" opacity="0.5"/>
+  <rect x="280" y="340" width="110" height="32" rx="16" fill="#2563EB" opacity="0.85"/>
+  <text x="400" y="450" text-anchor="middle" fill="#F8FAFC" font-family="Space Grotesk,Segoe UI,sans-serif" font-size="26" font-weight="700">Projet à venir</text>
+  <text x="400" y="478" text-anchor="middle" fill="#94A3B8" font-family="DM Sans,Segoe UI,sans-serif" font-size="14">Demo publique · identité BelkaCreator</text>
 </svg>

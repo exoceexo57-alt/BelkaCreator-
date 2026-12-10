@@ -1,23 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Aperçu projet">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Portfolio professionnel — aperçu grille projets">
   <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1020"/>
-      <stop offset="100%" stop-color="#05070D"/>
+    <linearGradient id="pobg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070D"/>
+      <stop offset="100%" stop-color="#0B1020"/>
     </linearGradient>
-    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="poac" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
       <stop offset="100%" stop-color="#06B6D4"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="500" fill="url(#pbg)"/>
-  <rect x="48" y="48" width="704" height="404" rx="18" fill="#111827" stroke="#1E3A5F" stroke-width="2"/>
-  <rect x="72" y="84" width="120" height="12" rx="6" fill="#2563EB" opacity="0.9"/>
-  <rect x="72" y="120" width="280" height="18" rx="6" fill="#F8FAFC" opacity="0.85"/>
-  <rect x="72" y="156" width="220" height="10" rx="5" fill="#94A3B8" opacity="0.55"/>
-  <rect x="72" y="220" width="300" height="160" rx="12" fill="#0B1020" stroke="#2563EB" stroke-opacity="0.35"/>
-  <rect x="400" y="220" width="300" height="72" rx="12" fill="#0B1020" stroke="#06B6D4" stroke-opacity="0.3"/>
-  <rect x="400" y="308" width="300" height="72" rx="12" fill="#0B1020" stroke="#3B82F6" stroke-opacity="0.3"/>
-  <rect x="0" y="492" width="800" height="8" fill="url(#line)"/>
-  <text x="72" y="420" fill="#60A5FA" font-family="ui-monospace,monospace" font-size="16">portfolio-pro</text>
+  <rect width="800" height="500" fill="url(#pobg)"/>
+  <rect x="48" y="40" width="200" height="420" rx="18" fill="#0B1224" stroke="#1E3A5F"/>
+  <circle cx="100" cy="100" r="28" fill="none" stroke="url(#poac)" stroke-width="2"/>
+  <circle cx="100" cy="100" r="18" fill="#1E293B"/>
+  <rect x="140" y="88" width="80" height="10" rx="5" fill="#F8FAFC" opacity="0.85"/>
+  <rect x="140" y="108" width="60" height="7" rx="3" fill="#64748B"/>
+  <rect x="72" y="160" width="152" height="10" rx="5" fill="#334155"/>
+  <rect x="72" y="186" width="152" height="10" rx="5" fill="#2563EB" opacity="0.55"/>
+  <rect x="72" y="212" width="152" height="10" rx="5" fill="#334155"/>
+  <rect x="72" y="238" width="152" height="10" rx="5" fill="#334155"/>
+  <rect x="72" y="300" width="152" height="40" rx="12" fill="#2563EB"/>
+  <text x="100" y="325" fill="#F8FAFC" font-family="DM Sans,Segoe UI,sans-serif" font-size="13" font-weight="700">Contact</text>
+
+  <!-- masonry -->
+  <rect x="280" y="40" width="220" height="190" rx="16" fill="#0B1224" stroke="#2563EB" stroke-opacity="0.4"/>
+  <rect x="300" y="60" width="100" height="10" rx="5" fill="url(#poac)"/>
+  <rect x="300" y="86" width="180" height="14" rx="5" fill="#F8FAFC" opacity="0.85"/>
+  <rect x="300" y="120" width="180" height="80" rx="10" fill="#05070D"/>
+  <path d="M320 180 C350 150 380 190 410 155 C430 135 450 170 460 160" fill="none" stroke="#06B6D4" stroke-width="2.5"/>
+
+  <rect x="520" y="40" width="232" height="120" rx="16" fill="#0B1224" stroke="#06B6D4" stroke-opacity="0.35"/>
+  <rect x="540" y="70" width="140" height="12" rx="5" fill="#F8FAFC" opacity="0.8"/>
+  <rect x="540" y="96" width="100" height="8" rx="4" fill="#64748B"/>
+
+  <rect x="280" y="250" width="160" height="210" rx="16" fill="#0B1224" stroke="#3B82F6" stroke-opacity="0.35"/>
+  <rect x="300" y="280" width="120" height="100" rx="10" fill="#05070D"/>
+  <rect x="300" y="400" width="90" height="10" rx="5" fill="#F8FAFC" opacity="0.75"/>
+  <rect x="300" y="420" width="70" height="8" rx="4" fill="#64748B"/>
+
+  <rect x="460" y="180" width="292" height="280" rx="16" fill="#0B1224" stroke="#2563EB" stroke-opacity="0.35"/>
+  <rect x="488" y="210" width="120" height="12" rx="6" fill="url(#poac)"/>
+  <rect x="488" y="240" width="236" height="16" rx="6" fill="#F8FAFC" opacity="0.88"/>
+  <rect x="488" y="274" width="200" height="8" rx="4" fill="#94A3B8" opacity="0.4"/>
+  <rect x="488" y="310" width="236" height="100" rx="12" fill="#05070D" stroke="#1E3A5F"/>
+  <rect x="508" y="340" width="70" height="40" rx="8" fill="#2563EB" opacity="0.4"/>
+  <rect x="592" y="340" width="70" height="40" rx="8" fill="#06B6D4" opacity="0.3"/>
+  <rect x="676" y="340" width="28" height="40" rx="8" fill="#3B82F6" opacity="0.35"/>
+  <text x="488" y="440" fill="#64748B" font-family="Space Grotesk,Segoe UI,sans-serif" font-size="12" letter-spacing="2">PORTFOLIO PRO</text>
 </svg>

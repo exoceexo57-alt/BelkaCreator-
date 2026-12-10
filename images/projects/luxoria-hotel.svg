@@ -1,23 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Aperçu projet">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="LUXORIA HOTEL — aperçu vitrine hôtelière">
   <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="lbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#05070D"/>
+    </linearGradient>
+    <linearGradient id="lnight" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0B1020"/>
       <stop offset="100%" stop-color="#05070D"/>
     </linearGradient>
-    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="lgold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
       <stop offset="100%" stop-color="#06B6D4"/>
     </linearGradient>
+    <linearGradient id="lbuild" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1224"/>
+    </linearGradient>
+    <radialGradient id="lmoon" cx="78%" cy="22%" r="20%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="800" height="500" fill="url(#pbg)"/>
-  <rect x="48" y="48" width="704" height="404" rx="18" fill="#111827" stroke="#1E3A5F" stroke-width="2"/>
-  <rect x="72" y="84" width="120" height="12" rx="6" fill="#2563EB" opacity="0.9"/>
-  <rect x="72" y="120" width="280" height="18" rx="6" fill="#F8FAFC" opacity="0.85"/>
-  <rect x="72" y="156" width="220" height="10" rx="5" fill="#94A3B8" opacity="0.55"/>
-  <rect x="72" y="220" width="300" height="160" rx="12" fill="#0B1020" stroke="#2563EB" stroke-opacity="0.35"/>
-  <rect x="400" y="220" width="300" height="72" rx="12" fill="#0B1020" stroke="#06B6D4" stroke-opacity="0.3"/>
-  <rect x="400" y="308" width="300" height="72" rx="12" fill="#0B1020" stroke="#3B82F6" stroke-opacity="0.3"/>
-  <rect x="0" y="492" width="800" height="8" fill="url(#line)"/>
-  <text x="72" y="420" fill="#60A5FA" font-family="ui-monospace,monospace" font-size="16">luxoria-hotel</text>
+  <rect width="800" height="500" fill="url(#lbg)"/>
+  <rect width="800" height="500" fill="url(#lmoon)"/>
+  <!-- skyline -->
+  <rect x="60" y="220" width="70" height="200" fill="url(#lbuild)"/>
+  <rect x="145" y="170" width="90" height="250" fill="url(#lbuild)"/>
+  <rect x="250" y="140" width="110" height="280" fill="url(#lbuild)" stroke="#2563EB" stroke-opacity="0.35"/>
+  <rect x="375" y="190" width="80" height="230" fill="url(#lbuild)"/>
+  <rect x="470" y="120" width="130" height="300" fill="url(#lbuild)" stroke="#06B6D4" stroke-opacity="0.3"/>
+  <rect x="620" y="200" width="100" height="220" fill="url(#lbuild)"/>
+  <!-- windows -->
+  <g fill="#2563EB" opacity="0.75">
+    <rect x="265" y="170" width="14" height="18" rx="2"/><rect x="290" y="170" width="14" height="18" rx="2"/><rect x="315" y="170" width="14" height="18" rx="2"/>
+    <rect x="265" y="210" width="14" height="18" rx="2"/><rect x="290" y="210" width="14" height="18" rx="2"/><rect x="315" y="210" width="14" height="18" rx="2"/>
+    <rect x="265" y="250" width="14" height="18" rx="2"/><rect x="290" y="250" width="14" height="18" rx="2"/><rect x="315" y="250" width="14" height="18" rx="2"/>
+  </g>
+  <g fill="#06B6D4" opacity="0.65">
+    <rect x="495" y="150" width="16" height="20" rx="2"/><rect x="525" y="150" width="16" height="20" rx="2"/><rect x="555" y="150" width="16" height="20" rx="2"/>
+    <rect x="495" y="190" width="16" height="20" rx="2"/><rect x="525" y="190" width="16" height="20" rx="2"/><rect x="555" y="190" width="16" height="20" rx="2"/>
+    <rect x="495" y="230" width="16" height="20" rx="2"/><rect x="525" y="230" width="16" height="20" rx="2"/><rect x="555" y="230" width="16" height="20" rx="2"/>
+  </g>
+  <rect x="0" y="418" width="800" height="82" fill="url(#lnight)"/>
+  <rect x="0" y="418" width="800" height="2" fill="url(#lgold)"/>
+  <!-- UI chrome overlay -->
+  <rect x="48" y="40" width="280" height="72" rx="14" fill="rgba(11,16,32,0.88)" stroke="#1E3A5F"/>
+  <text x="68" y="70" fill="#F8FAFC" font-family="Space Grotesk,Segoe UI,sans-serif" font-size="22" font-weight="700">LUXORIA</text>
+  <text x="68" y="94" fill="#60A5FA" font-family="DM Sans,Segoe UI,sans-serif" font-size="12" letter-spacing="3">HOTEL EXPERIENCE</text>
+  <rect x="560" y="48" width="180" height="40" rx="20" fill="#2563EB"/>
+  <text x="600" y="73" fill="#F8FAFC" font-family="DM Sans,Segoe UI,sans-serif" font-size="14" font-weight="700">Réserver</text>
+  <text x="48" y="460" fill="#94A3B8" font-family="DM Sans,Segoe UI,sans-serif" font-size="14">Vitrine hôtelière · ambiance nocturne · UI premium</text>
 </svg>
