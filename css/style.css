@@ -213,6 +213,13 @@ select {
   -webkit-backdrop-filter: blur(8px);
 }
 
+.btn:disabled,
+.btn[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;
@@ -664,10 +671,31 @@ select {
   resize: vertical;
 }
 
+.form-intro {
+  margin: 0 0 1rem;
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.form-actions .btn {
+  flex: 1 1 12rem;
+}
+
 .form-hint {
   margin: 0.35rem 0 0;
   color: var(--gray);
   font-size: 0.86rem;
+}
+
+.form-hint code {
+  font-size: 0.84em;
+  color: var(--blue-light);
 }
 
 .form-status {
@@ -731,6 +759,16 @@ select {
 .channel span {
   color: var(--gray);
   font-size: 0.9rem;
+}
+
+.channel.channel-pending {
+  cursor: pointer;
+  opacity: 0.88;
+  border-style: dashed;
+}
+
+.channel.channel-pending:hover {
+  border-color: rgba(148, 163, 184, 0.45);
 }
 
 /* Home teaser strips */

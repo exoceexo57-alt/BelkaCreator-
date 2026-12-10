@@ -15,7 +15,7 @@
     document.body.classList.toggle("nav-open", isOpen);
     toggle.setAttribute("aria-expanded", String(isOpen));
     toggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
-    setToggleIcon(isOpen ? "x" : "home");
+    setToggleIcon(isOpen ? "x" : "menu");
   }
 
   toggle.addEventListener("click", function () {

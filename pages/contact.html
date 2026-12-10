@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contactez BelkaCreator sur WhatsApp (+243 832 423 088) ou retrouvez le profil GitHub pour discuter de votre projet web.">
+  <meta name="description" content="Contactez BelkaCreator : formulaire e-mail, WhatsApp (+243 832 423 088) ou profil GitHub.">
   <meta name="theme-color" content="#05070D">
   <title>Contact — BelkaCreator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/animations.css">
-  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -23,7 +23,7 @@
         <span>BelkaCreator</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
-        <i data-lucide="home" aria-hidden="true"></i>
+        <i data-lucide="menu" aria-hidden="true"></i>
       </button>
       <nav id="menu-principal" class="nav-links" aria-label="Navigation principale">
         <a href="../index.html">Accueil</a>
@@ -42,7 +42,7 @@
       <div class="container reveal">
         <span class="eyebrow">Contact</span>
         <h1>Parlons de votre prochain site</h1>
-        <p>Décrivez votre idée, votre délai ou votre brief — le canal officiel est WhatsApp.</p>
+        <p>Formulaire e-mail (ouvre votre boîte mail) et WhatsApp — décrivez votre idée, délai ou brief.</p>
         <div class="contact-cta-row">
           <a class="btn btn-whatsapp" href="https://wa.me/243832423088" target="_blank" rel="noopener noreferrer">
             Me contacter sur WhatsApp
@@ -55,6 +55,8 @@
     <section class="section">
       <div class="container contact-layout">
         <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+          <h2 class="eyebrow" style="margin-bottom:0.85rem;">Formulaire e-mail</h2>
+          <p class="form-intro">Remplissez les champs : l’envoi e-mail ouvre votre client mail (mailto) avec sujet et message préremplis. WhatsApp reste disponible en parallèle.</p>
           <div class="form-grid">
             <div class="form-field">
               <label for="name">Nom</label>
@@ -72,15 +74,21 @@
               <label for="message">Message</label>
               <textarea id="message" name="message" required placeholder="Parlez-moi de votre projet…"></textarea>
             </div>
-            <button class="btn btn-whatsapp" type="submit">
-              Envoyer via WhatsApp
-              <i data-lucide="message-circle" width="18" height="18" aria-hidden="true"></i>
-            </button>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit" id="email-submit">
+                Ouvrir mon e-mail
+                <i data-lucide="mail" width="18" height="18" aria-hidden="true"></i>
+              </button>
+              <button class="btn btn-whatsapp" type="submit" id="whatsapp-submit">
+                Envoyer via WhatsApp
+                <i data-lucide="message-circle" width="18" height="18" aria-hidden="true"></i>
+              </button>
+            </div>
             <p class="form-hint">
-              Le formulaire est opérationnel : il ouvre WhatsApp
-              <strong>(+243 832 423 088)</strong> avec votre message prérempli
-              (nouvel onglet, ou même onglet si les pop-ups sont bloqués).
-              Votre e-mail sert uniquement à figurer dans le message pour le rappel — aucun envoi serveur.
+              <strong>E-mail :</strong> ouvre votre boîte mail via <code>mailto:</code> dès qu’une adresse BelkaCreator officielle est publiée
+              (aucune adresse inventée). <strong>WhatsApp :</strong> ouvre
+              <strong>+243 832 423 088</strong> avec le message prérempli.
+              Votre e-mail figure dans le message pour le rappel — aucun envoi serveur.
             </p>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </div>
@@ -95,6 +103,13 @@
               <div>
                 <strong>WhatsApp</strong>
                 <span>+243 832 423 088</span>
+              </div>
+            </a>
+            <a class="channel channel-pending" id="email-channel" aria-disabled="true" role="link" tabindex="0">
+              <i data-lucide="mail" aria-hidden="true"></i>
+              <div>
+                <strong>E-mail</strong>
+                <span data-email-detail>Adresse officielle à confirmer — WhatsApp disponible</span>
               </div>
             </a>
             <a class="channel" href="https://github.com/exoceexo57-alt" target="_blank" rel="noopener noreferrer">
